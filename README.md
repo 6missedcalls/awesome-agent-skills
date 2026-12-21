@@ -48,6 +48,7 @@ Think of them as **apps for your AI agent** — install one, and your agent gain
 |:------|:------------|:-----:|:-----:|
 | [**Video Editing Skill**](#-video-editing-skill) | Trim, jump cut, caption (Hormozi/standard/minimal), text overlay, and speed change videos using FFmpeg + Whisper | 6 scripts | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github&logoColor=white)](https://github.com/6missedcalls/video-editing-skill) |
 | [**Revid Skill**](#-revid-skill) | Revid API V2 automation for AI video creation, rendering, publishing, and media workflows | CLI wrapper | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github&logoColor=white)](https://github.com/6missedcalls/revid-skill) |
+| [**Kling Video Skill**](#kling-video-skill) | Use a reference clip to guide motion, extend a prior render, and retrieve the result by task ID | API recipes | [SKILL.md](https://github.com/AceDataCloud/Skills/tree/main/skills/kling-video) |
 
 ### Presentations & Docs
 
@@ -145,6 +146,12 @@ Wraps the Revid.ai API into a clean script-first workflow. Handles render jobs, 
 REVID_API_KEY=... bash scripts/revid_api.sh render payloads/render.json
 REVID_API_KEY=... bash scripts/revid_api.sh status <project-id>
 ```
+
+---
+
+### Kling Video Skill
+
+This Apache-2.0 skill documents using Kling through Ace Data Cloud, including still-to-video motion control and clip extension. The [skill examples](https://github.com/AceDataCloud/Skills/tree/main/skills/kling-video) describe estimating the reference-video charge and looking up the original task before starting another render. Rendering requires an Ace Data Cloud credential and can incur charges.
 
 ---
 
